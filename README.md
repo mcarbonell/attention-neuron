@@ -1,8 +1,21 @@
-# Attention Neuron: Intelligence is Learning Where to Look
+# Attention Neuron: Experimental Research Lab & Incubator (`v1–v395`)
 
-![Status](https://img.shields.io/badge/Status-Research--Prototype-blue)
-![Architecture](https://img.shields.io/badge/Architecture-Spectral%20%2F%20Geometric%20%2F%20Complex-orange)
-![Efficiency](https://img.shields.io/badge/Efficiency-up%20to%2099.9%25%20Parameter%20Reduction-green)
+![Status](https://img.shields.io/badge/Status-Experimental%20Lab%20(v1--v395)-blue)
+![Experiments](https://img.shields.io/badge/Experiments-266%2B%20Documented%20(23%20Eras)-purple)
+![Architecture](https://img.shields.io/badge/Architecture-Spectral%20%2F%20Topographic%20%2F%20Complex-orange)
+
+> **Role of this repository:** `attention-neuron` is the **small-scale experimental laboratory and incubator** (266+ documented experiments across 23 eras, `v1–v395`, including audited negative anchors and falsifications) from which multiple standalone research repositories graduated once validated. See the complete chronological ledger in [`docs/EXPERIMENTOS_RESUMEN.md`](docs/EXPERIMENTOS_RESUMEN.md).
+
+### Graduated Standalone Repositories Spawned Here
+| Graduated Repo | Origin Eras | Core Focus |
+|---|---|---|
+| [`delta-phase`](https://github.com/mcarbonell/delta-phase) | `v298–v361` | $O(N)$ complex-phase Delta-rule matrix memory ($O(1)$ state) |
+| [`dirichlet-regularization`](https://github.com/mcarbonell/dirichlet-regularization) | `v379–v395` | 2D Dirichlet topographic Transformers, `<1.0 bpp` Base-3 trits, `<1 MB SRAM` C-DMA |
+| [`phase-attention`](https://github.com/mcarbonell/phase-attention) | `v375–v378` | Multiplier-free $O(N)$ linear attention on $U(1)$ for Edge AI / TinyML |
+| [`tiny-thinker`](https://github.com/mcarbonell/tiny-thinker) | Scaling testbed | From-scratch ~72M experimental LLM testing spectral & DeltaPhase architectures |
+| [`spec-rama`](https://github.com/mcarbonell/spec-rama) | `v288–v290`, spectral eras | Weight permutation (TSP) + spectral core PEFT (DCT / FWHT / DWT) |
+| [`smo-optimizer`](https://github.com/mcarbonell/smo-optimizer) & [`cyberpid`](https://github.com/mcarbonell/cyberpid) | `v125–v127`, `v261–v274` | Spectral optimizer state compression (93.6% RAM saving) & PID control optimizer |
+| [`pac-clasifier`](https://github.com/mcarbonell/pac-clasifier) & [`vectorizer-ai`](https://github.com/mcarbonell/vectorizer-ai) | `v50–v57`, `v74–v86` | Purifying Archetype Classifier & differentiable Bézier SVG painter |
 
 > **"Attention is All You Need" — Vaswani et al., 2017**
 >
@@ -57,7 +70,7 @@ Fixed Substrate (Dictionary)  ×  Learnable Attention Mask  →  Effective Weigh
 
 ---
 
-## 🚀 Six Research Eras (287+ Experiments)
+## 🚀 Research Eras (`v1–v395`, 266+ Documented Experiments)
 
 ### 1. Multiplicative Gating & Phase Bias (v1–v18)
 **Insight**: Gating frozen backbones >> additive tuning (LoRA).  
@@ -92,11 +105,18 @@ Backprop physically moves curve endpoints → 100% resolution-invariant, adversa
 **Conformal Optics**: Weight matrix = projection of 2D texture deformed by trainable conformal map.  
 📄 [Phase-nGPT](docs/findings_v282_ultimate_phase_ngpt.md) | [Poincaré](docs/findings_v286_poincare_attention.md) | [Conformal](docs/findings_v287_conformal_optics.md)
 
-### 7. Complex Delta Phase Holographic State Memory (v300–v301)
+### 7. Complex Delta Phase Holographic State Memory (v298–v367)
 **Holographic $O(N)$ Recurrence**: Keys and Queries projected to the complex $U(1)$ unit circle $K = e^{i\theta_k}, Q = e^{i\theta_q}$.  
-**Capacity Scaling Law**: Iso-state-memory (iso-floats) benchmarking against Real DeltaNet. Under capacity pressure (64 pairs, $L=512$), Real DeltaNet collapses to **51.69%**, while Complex Delta Phase sustains **99.11% associative recall**.  
-**Decisive Rectangular Hypothesis**: Proves intrinsic $U(1)$ phase interference cancellation across square and rectangular state allocations.  
-📄 [V300 Capacity Scaling](scratch/prototype_v300_capacity_scaling.py) | [V301 Decisive Benchmark](scratch/prototype_v301_decisive_benchmark.py)
+**Audited Negative Anchors (`v347–v348`)**: Diagonal state-space PAIIR hit a hard ceiling (23% vs 100% matrix state) and was explicitly retired in favor of matrix state updates.  
+**Capacity Scaling (`v298–v361`)**: Under capacity-matched MQAR, Complex Delta Phase sustains **99.11%–100%** recall and graduated into [`delta-phase`](https://github.com/mcarbonell/delta-phase). Also explored multi-head 2D/1D foveal attention (`v362–v367`).
+
+### 8. Multiplier-Free $U(1)$ Phase Attention (v375–v378)
+Scalar complex phase attention and CORDIC/add-only operators achieving **100% associative recall** with ~1,745 parameters and zero multiplications → graduated into [`phase-attention`](https://github.com/mcarbonell/phase-attention).
+
+### 9. Topographic Dirichlet Transformers & Sub-1 MB Silicon DMA (v379–v395)
+**2D Dirichlet Regularization**: Breaks permutation invariance in Transformers, confining >92% of weight energy to low 2D-DCT frequencies.  
+**Base-3 Trit Quantization & C-DMA Micro-Kernel (`v392–v395`)**: **0.931–0.945 bpp** (~34× compression), **500–642 KB active SRAM**, and native zero-copy C-DMA streaming inference at **77.4 tok/s** ($L=6$) up to 10M–20M TinyStories → graduated into [`dirichlet-regularization`](https://github.com/mcarbonell/dirichlet-regularization).  
+📄 Full ledger: [`docs/EXPERIMENTOS_RESUMEN.md`](docs/EXPERIMENTOS_RESUMEN.md)
 
 ---
 
